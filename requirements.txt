@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+corner
+astropy
+pytest
