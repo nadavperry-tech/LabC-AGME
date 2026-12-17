@@ -1,0 +1,203 @@
+%% =====================================================================
+%% 4  RESULTS
+%% Figure-first: decide the figure, then write the paragraph around it.
+%% Every figure and table referenced in the text; numbers with uncertainties.
+%% Guide: results here, interpretation in Conclusions.
+%% =====================================================================
+\section{Results} \label{sec:results}
+
+\subsection{Part A} \label{sec:results_A}
+\todo{Histograms, Fig.~\ref{fig:histA}, and the Part A column of
+Table~\ref{tab:results}. Key numbers: E1 $\tE = 23.5\pm1.1$\dayunit,
+$2.6\sigma$ above OGLE's 20.54\dayunit\ ($2.2\sigma$ with the model bias);
+E2 consistent with OGLE when $\fbl$ is taken from OGLE.}
+
+\begin{figure}[t!]
+\centering
+\includegraphics[width=\columnwidth]{figures/partA_bootstrap_6hist.pdf}
+\caption{Bootstrap distributions of $\tO$, $\uo$, $\tE$ for both events.
+\todo{caption}}
+\label{fig:histA}
+\end{figure}
+
+\subsection{Part B} \label{sec:results_B}
+With $\tE$ fixed to our Part A value, the grid gives
+$\tO = 2458604.267\pm0.099$ and $\uo = 0.8091\pm0.0023$ (rescaled profile
+intervals; the raw $\dchisq=1$ intervals are $\pm0.023$\dayunit\ and
+$\pm0.0005$). The surface has a single smooth minimum and the two
+parameters are uncorrelated ($\rho = 0.01$), so slice, profile and marginal
+intervals agree (Fig.~\ref{fig:gridB}). The fit, however, is poor:
+$\chisqred = 34.5$. With $\tE = 23.46$\dayunit\ the model is too wide in
+the wings and too low at the peak, by about 3\% in each.
+
+The $\tE$ ladder (Table~\ref{tab:tEladder}) shows that the full light curve
+prefers OGLE's time scale: $\chisqmin(\tE)$ has its minimum at
+$\tE = 20.54$\dayunit, where $\chisqred = 3.42$, the same value as in the
+Part A peak window (3.56); only the under-reported errors remain. Our Part A
+value is excluded by $\dchisq\approx 14\,000$.
+
+The simulations explain the offset of Part B from OGLE completely. A fixed
+$\tE$ that is 14.4\% too long (23.46/20.54) shifts $\tO$ by
+$+0.127$\dayunit\ and $\uo$ by $+0.028$ and gives $\chisqred = 35$; we
+observe $+0.139$\dayunit, $+0.028$ and 34.5. At OGLE's $\tE$ the grid gives
+$\tO = 2458604.127$ and $\uo = 0.7811$, both equal to OGLE's values. A
+left--right residual test (mean residual within $2\tE$ before versus after
+the peak) finds no asymmetry ($0.3\sigma$ in the main run, $-1.05\sigma$ at
+the best $\tE$).
+
+\begin{figure}[t!]
+\centering
+\includegraphics[width=\columnwidth]{figures/partB_E1_heatmap.pdf}
+\caption{$\chisq$ map over ($\tO$, $\uo$) for \EvOne\ with $\fbl=1$ and
+$\tE=23.46$\dayunit\ fixed. Contours: $\dchisq=1$ (one parameter at a time)
+and 2.30, 6.18, 11.8 (joint 68, 95, 99.7\%), after error rescaling.
+\todo{one-sentence take-away}}
+\label{fig:gridB}
+\end{figure}
+
+\begin{deluxetable}{lcccc}
+\tabletypesize{\footnotesize}
+\tablecolumns{5}
+\tablecaption{Part B results for E1 with $\fbl=1$ and $\tE$ fixed to
+different values (451 degrees of freedom). Errors are rescaled.\label{tab:tEladder}}
+\tablehead{
+  \colhead{$\tE$ source} & \colhead{$\tE$} & \colhead{$\chisqred$}
+  & \colhead{$\tO-2458600$} & \colhead{$\uo$}\\
+  \colhead{} & \colhead{(d)} & \colhead{} & \colhead{(d)} & \colhead{}
+}
+\startdata
+Part A & 23.46 & 34.5 & $4.267\pm0.099$ & $0.8091\pm0.0023$ \\
+Part A $-$ bias & 22.77 & 22.1 & $4.236\pm0.078$ & $0.8024\pm0.0018$ \\
+Cross-survey & 22.54 & 18.7 & $4.225\pm0.071$ & $0.8002\pm0.0017$ \\
+OGLE & 20.54 & 3.42 & $4.127\pm0.029$ & $0.7811\pm0.0007$ \\
+\enddata
+\end{deluxetable}
+
+\subsection{Part C} \label{sec:results_C}
+Table~\ref{tab:results} and Fig.~\ref{fig:cornerC} give the four-parameter
+results.
+
+\textit{E1.} With $\Fbase$ fitted, all four parameters agree with OGLE
+within $1.3\sigma$, and $\fbl = 1.15^{+0.16}_{-0.13}$ is consistent with no
+blending, as in OGLE's fit. The fit with the fixed all-season baseline
+agrees with OGLE within $0.6\sigma$. The price of freeing $\tE$ and $\fbl$
+is precision: the error on $\uo$ grows from 0.002 (Part B) to 0.05 because
+the $\uo$--$\tE$--$\fbl$ degeneracy opens up. The data constrain the
+product $\uo\tE = 16.45\pm0.26$\dayunit\ to 1.5\%, while $\tE$ alone is
+known to 4.4\%. The marginal intervals of the corner plot are
+slightly narrower than the profile ones (E1: $\tE = 19.36^{+0.82}_{-0.77}$
+against $19.45^{+0.87}_{-0.85}$\dayunit), because beyond about $1\sigma$
+the $\chisq$ valley rises faster than a parabola and the tails hold less
+probability than a Gaussian's would. We quote the profile intervals.
+
+\textit{E2.} Here the result depends on the baseline. With the all-season
+$\Fbase$ we reproduce OGLE: $\tE = 27.17\pm0.83$\dayunit\ and
+$\fbl = 0.319\pm0.019$, within $0.6\sigma$. With $\Fbase$ fitted to the
+2019 data ($\dchisq\approx880$ better), the source is barely blended,
+$\fbl = 0.91^{+0.10}_{-0.09}$, and $\tE = 15.81^{+0.62}_{-0.64}$\dayunit,
+$14\sigma$ from OGLE. Only $\tO$ is the same in every version. The
+fitted-baseline result is stable to the window ($\tE = 16.0$, 15.8 and
+15.6\dayunit\ for $\pm2$, 3 and $4\,\tE$).
+
+\textit{\kmt.} The independent \kmt\ photometry of E2 gives
+$\tE = 15.85\pm0.57$\dayunit\ on its own, which confirms the
+fitted-baseline result and is inconsistent with OGLE's 26.7\dayunit\ at
+about $15\sigma$. \kmt\ covers only the 2019 season, so it cannot test the
+baseline drift itself, but it tests the same-season answer with independent
+telescopes and photometry. For E1, the merged OGLE+\kmt\ set gives
+$\tE = 19.27\pm0.37$\dayunit, 2.3 times tighter than OGLE alone
+(Fig.~\ref{fig:joint}). Its peak is 1.2\,h earlier than OGLE's model.
+
+%% HERO FIGURE: full page width (figure* spans both columns).
+\begin{figure*}[t!]
+\centering
+\includegraphics[width=0.49\textwidth]{figures/partC_E1_free_corner.pdf}\hfill
+\includegraphics[width=0.49\textwidth]{figures/partC_E2_free_corner.pdf}
+\caption{Four-parameter posteriors from the aligned $35^4$ grids for \EvOne\
+(left) and \EvTwo\ (right), with $\Fbase$ fitted. Lines mark OGLE's
+values. The tilted, elongated $\uo$--$\tE$--$\fbl$ contours are the
+degeneracy that makes axis-aligned grids fail. Panel titles give the
+marginal median and 16--84\% range; the profile values of
+Table~\ref{tab:results} are our main result. \todo{take-away sentence}}
+\label{fig:cornerC}
+\end{figure*}
+
+\begin{deluxetable*}{llcccccc}
+\tablecaption{Best-fit parameters compared with OGLE.\label{tab:results}}
+\tablehead{
+  \colhead{Event} & \colhead{Parameter} & \colhead{Part A}
+  & \colhead{Part C} & \colhead{Part C}
+  & \colhead{OGLE+\kmt} & \colhead{OGLE EWS} & \colhead{$\Nsig$}\\
+  \colhead{} & \colhead{} & \colhead{}
+  & \colhead{($\Fbase$ fitted)} & \colhead{($\Fbase$ fixed)}
+  & \colhead{} & \colhead{} & \colhead{}
+}
+\startdata
+E1 & $\tO-2458600$ (d) & $3.96\pm0.11$ & $4.124\pm0.029$ & $4.127\pm0.029$ & $4.077\pm0.011$ & $4.127\pm0.016$ & 0.1 \\
+E1 & $\uo$ & $0.784\pm0.003$ & $0.844^{+0.057}_{-0.051}$ & $0.798\pm0.030$ & $0.852\pm0.024$ & 0.781 & 1.2 \\
+E1 & $\tE$ (d) & $23.5\pm1.1\pm0.7$ & $19.45^{+0.87}_{-0.85}$ & $20.27\pm0.47$ & $19.27\pm0.37$ & $20.54\pm0.02$ & 1.3 \\
+E1 & $\fbl$ & 1 (fixed) & $1.15^{+0.16}_{-0.13}$ & $1.04\pm0.07$ & --- & 1.000 & 1.1 \\
+\hline
+E2 & $\tO-2458670$ (d) & $-1.74\pm0.10$ & $-1.860\pm0.036$ & $-1.866\pm0.046$ & $-1.856\pm0.018$ & $-1.864\pm0.024$ & 0.1 \\
+E2 & $\uo$ & $0.321\pm0.009$ & $0.655^{+0.043}_{-0.038}$ & $0.314\pm0.014$ & $0.644\pm0.029$ & $0.320\pm0.008$ & 8.1 \\
+E2 & $\tE$ (d) & $28.3\pm1.5\pm1.3$ & $15.81^{+0.62}_{-0.64}$ & $27.17\pm0.83$ & $15.96\pm0.50$ & $26.68\pm0.45$ & 14.0 \\
+E2 & $\fbl$ & 0.325 (OGLE) & $0.91^{+0.10}_{-0.09}$ & $0.319\pm0.019$ & --- & $0.325\pm0.011$ & 6.2 \\
+\enddata
+\tablecomments{Part A errors are bootstrap (statistical); for $\tE$ the
+second error is the systematic model bias of the parabola, from simulations
+(Sec.~\ref{sec:methods_A}). Part C errors are rescaled profile intervals from the
+degeneracy-aligned grids. $\Nsig$ compares Part C ($\Fbase$ fitted) with
+OGLE. $\chisqred$ of the Part C fits: 3.42 (E1), 2.36 (E2). $\fbl$ is not
+compared across surveys (Sec.~\ref{sec:methods_merged}).}
+\end{deluxetable*}
+
+\begin{figure*}[t!]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/joint_E1.pdf}
+\caption{$\tO$, $\uo$ and $\tE$ of \EvOne\ from OGLE alone, \kmt\ alone and
+the merged OGLE+\kmt\ fit, with the Part C result for comparison. Dashed
+lines: OGLE EWS values. \todo{take-away; possibly add E2 as a second row}}
+\label{fig:joint}
+\end{figure*}
+
+\subsection{Physical parameters of the lens} \label{sec:results_D}
+\textit{Parallax.} The injection test shows that E1 can detect an East--West
+parallax of $|\boldsymbol{\pi}_{\rm E}| \ge 0.2$ (95\% of injections pass),
+but not a North--South one, and that E2 cannot detect parallax at all. E2
+peaked two weeks after the bulge was at opposition, when the Earth's
+acceleration projected on the sky is close to zero; E1 peaked about 50 days
+before opposition and is also longer. On the real data, the best E1 fit has
+$\boldsymbol{\pi}_{\rm E} = (0.11, 0.14)$ (N, E) with
+$\dchisq/\chisqred = 8.2$, below the threshold of 9 set in advance, so we
+report no detection. It gives the bound $\pi_{{\rm E},E} \in [-0.10, 0.30]$
+(95\%). E2 gives $\dchisq/\chisqred = 2.2$, as the test predicted. Both
+results agree with the absence of asymmetry found in Part B.
+
+\textit{Mass and distance.} Figure~\ref{fig:massD} shows the posteriors.
+Using $\tE$ and the $\boldsymbol{\pi}_{\rm E}$ grid, the lens of E1 has
+$\ML = 0.27^{+0.24}_{-0.13}\,\Msun$ at $\DL = 6.8^{+1.3}_{-1.8}$\,kpc, and
+that of E2 $\ML = 0.26^{+0.29}_{-0.16}\,\Msun$ at
+$\DL = 7.1^{+1.1}_{-1.9}$\,kpc. The posteriors are broad, about a factor of 4 in mass, because one
+time scale mixes mass, distance and velocity. Even without a detection, the
+parallax bound helps for E1: it excludes nearby low-mass disk lenses and
+lowers the median mass from 0.35 to 0.27\,$\Msun$.
+
+The analysis choices of the earlier parts carry through to the physics. For
+E1 the peak-only $\tE$ of Part A would give 0.40\,$\Msun$. For E2 the
+all-season baseline (OGLE-like $\tE = 27.2$\dayunit) gives 0.43\,$\Msun$
+against 0.29\,$\Msun$ with the fitted baseline (both from $\tE$ alone), a
+factor of 1.5, larger than the effect of the parallax bound. The blend-light test removes only
+2.6\% (E1) and 1.9\% (E2) of the posterior, below the 10\% we set in
+advance: a $0.3\,\Msun$ dwarf at 7\,kpc behind $A_I\approx1.2$ has
+$I\approx24$, far fainter than the blend.
+
+\begin{figure*}[t!]
+\centering
+\includegraphics[width=\textwidth]{figures/partD_mass_distance.pdf}
+\caption{Posterior of lens mass and distance from the Galactic model. Left:
+E1 weighted by $\tE$ and $\boldsymbol{\pi}_{\rm E}$; middle: E2, same;
+right: E2 with the OGLE-like all-season baseline ($\tE\approx27$\dayunit),
+weighted by $\tE$ only, which moves the median mass from 0.29 to
+0.43\,$\Msun$ (same weighting with the fitted baseline). \todo{take-away}}
+\label{fig:massD}
+\end{figure*}

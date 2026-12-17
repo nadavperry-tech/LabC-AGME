@@ -1,0 +1,33 @@
+%% =====================================================================
+%% APPENDICES -- technical side checks that do not change the story.
+%% Sections are lettered automatically (A, B, ...); equations become (A1).
+%% =====================================================================
+\section{Grid convergence} \label{app:convergence}
+\todo{Minimum position versus refinement level (data in
+\texttt{results/partB/partB\_E1.json} and
+\texttt{results/partC/partC\_<E>\_free.json} in the repository). Key
+points: Part B converges in 4 levels; Part C needed the ``no shrink while
+open'' rule (E2 first ended at $\tE=39.5$\dayunit); the 4D and exact 3D
+minima agree to $\dchisq<0.04$.}
+
+\section{Sensitivity to the fit window and baseline} \label{app:sensitivity}
+Table~\ref{tab:window} repeats the Part C fit ($\Fbase$ fitted, least
+squares) for three data windows. The window moves E1's $\tE$ by up to
+1.6\dayunit\ (about $2\sigma$), through the same degeneracy: with fewer
+points in the wings $\fbl$ is less constrained. We treat this as a
+systematic. E2 is stable. The baseline choice matters much more for E2
+(Sec.~\ref{sec:results_C}).
+
+\begin{deluxetable}{lccc}
+\tablecaption{Part C results for different data windows, from least
+squares (the grid gives E1 $\tE = 19.45$\dayunit\ for the main window; the
+two methods agree to $0.03\sigma$).\label{tab:window}}
+\tablehead{
+  \colhead{Window} & \colhead{E1 $\tE$ (d)} & \colhead{E1 $\fbl$} & \colhead{E2 $\tE$ (d)}
+}
+\startdata
+$\pm2\,\tE$ & 21.04 & 0.96 & 16.0 \\
+$\pm3\,\tE$ (main) & 19.47 & 1.15 & 15.8 \\
+$\pm4\,\tE$ & 19.89 & 1.09 & 15.6 \\
+\enddata
+\end{deluxetable}
