@@ -49,6 +49,27 @@ parameter is used as input. Appendix~\ref{app:sensitivity} varies the
 window.
 
 \subsection{Part A: parabolic fit to the peak} \label{sec:methods_A}
+%% ---- FACT SHEET (Claude, 2026-12-17): claims + numbers + sources, no prose. ----
+%% - Model near the peak: F = c0 + c1 tau + c2 tau^2, linear least squares
+%%   (QR of the weighted design matrix). Conversion: t0 = t_ref - c1/(2c2);
+%%   F_peak -> A0 -> u0; tE from the curvature c2 (Part A log sec. 1).
+%% - DEGENERACY (key sentence): a parabola gives 3 numbers (peak time, peak
+%%   flux, curvature) for 4 unknowns (t0,u0,tE,f_bl) -> f_bl must be given.
+%%   Example: f_bl=1.0/0.5/0.2 with u0=0.489/0.300/0.142, tE=16.5/25.0/49.4 d
+%%   give the identical parabola.
+%% - Window |t-t0|<k u0 tE: E1 k=0.30 (+-4.81 d, 53 pts), E2 k=0.40
+%%   (+-3.42 d, 40 pts). k chosen from simulations on the real time stamps
+%%   (S2): model bias of tE grows with k (E1 +3.4% at 0.30, +13% at 0.6,
+%%   +28% at 1.0); at k=0.1 the fit breaks.
+%% - Model bias from S2 reported as a systematic: E1 +0.69 d, E2 +1.30 d.
+%% - Errors: pairs bootstrap, N_B=2e4, Gaussian fit to each histogram.
+%%   Why bootstrap: S3 shows sigma_boot tracks the true scatter within
+%%   10-15% even when errors are under-reported 1.5x; the analytic sigma
+%%   is then 35% too small.
+%% - Fitter validated (S1): bias <0.03 sigma, pull std 0.98-1.01.
+%% - E2: f_bl drawn from N(0.325, 0.011) in each bootstrap iteration;
+%%   f_bl=1 comparison run shows the cost of ignoring blending.
+%% - Baseline F_base from points beyond 10 tE (all seasons).
 \todo{Short; details in the Part A log: parabola in flux over
 $|t-\tO| < k\,\uo\tE$ (E1 $k=0.30$, 53 points; E2 $k=0.40$, 40 points),
 linear least squares, pairs bootstrap with $N_B = 2\times10^4$, model bias
@@ -78,7 +99,7 @@ stamps and error bars, with the truth set to the best free fit
 ($\tO = 2458604.127$, $\uo=0.781$, $\tE=20.54$\dayunit), and run the same
 grid on each. With noise equal to the reported $\sigma$ (1000
 realisations) the grid is unbiased and the $\dchisq=1$ interval covers the
-truth in 66--69\% of cases. With realistic noise ($1.85\,\sigma$, which
+truth in 66--70\% of cases. With realistic noise ($1.85\,\sigma$, which
 reproduces the observed $\chisqred$), the raw coverage drops to 39--43\%
 and the rescaled one is 68\%. Finally, we fix $\tE$ to a wrong value
 (0.90--1.144 times the truth) to measure the bias this causes in $\tO$ and
@@ -118,7 +139,8 @@ E1), and a grid sized from it cuts off the tails of the marginal. $\chisq$ is st
 exactly in every cell; the Hessian only orients the grid. As checks, an
 exact three-dimensional grid over $(\tO, \uo, \tE)$ with $\fbl$ and
 $\Fbase$ in closed form reaches the same $\chisqmin$ (to 0.03), and the
-grid intervals agree with least squares to within 5\%. The nested 4D search
+grid intervals agree with least squares to within 1\% for the main fits
+(within 10\% for the E2 fixed-baseline run). The nested 4D search
 takes 2.4--6.2\,min per event (5--12\,M cells) on four cores, against less
 than 0.1\,s for least squares.
 

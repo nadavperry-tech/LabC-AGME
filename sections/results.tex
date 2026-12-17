@@ -7,6 +7,24 @@
 \section{Results} \label{sec:results}
 
 \subsection{Part A} \label{sec:results_A}
+%% ---- FACT SHEET (Claude, 2026-12-17): claims + numbers + sources, no prose. ----
+%% - E1 (f_bl=1): t0 = 2458603.96+-0.11 (1.4 sigma from OGLE), u0 =
+%%   0.7837+-0.0028 (1.0 sigma), tE = 23.46+-1.14 (stat) +-0.69 (sys) d vs
+%%   OGLE 20.54 -> 2.6 sigma (2.2 with the systematic). chi2/dof = 3.56.
+%% - E2 (f_bl=0.325 from OGLE): t0 1.1 sigma, u0 0.3206+-0.0090 (0.1 sigma),
+%%   tE 28.27+-1.53 d (1.0 sigma; 0.8 with sys). chi2/dof = 1.74.
+%% - E2 with f_bl=1: u0 0.673 (34.5 sigma), tE 15.31 d (13.3 sigma): the
+%%   degeneracy in action; motivates fitting f_bl in Part C.
+%%   (Foreshadow: Part C finds f_bl~0.9 and tE 15.8 for E2 -- close to
+%%   this "wrong" run! Worth one careful sentence in Conclusions, not here.)
+%% - sigma_boot ~ sigma_analytic x sqrt(chi2/dof) (E1 1.14 vs 1.09 d),
+%%   as S3 predicts for under-reported errors. 0 rejected resamples.
+%% - t0 is the same for both f_bl (depends only on c1/c2).
+%% - tE histograms are right-skewed (tE ~ 1/sqrt|c2|), Gaussian mu and
+%%   median agree.
+%% - Extra credit (KMTNet peak data, same method): KMT tE_eff 22.4+-1.6 d,
+%%   OGLE - KMT = 0.3+-2.1 d (0.15 sigma) -> not an OGLE-photometry fluke;
+%%   every data set puts the peak ~6 h earlier than OGLE's model (2.6 sigma).
 \todo{Histograms, Fig.~\ref{fig:histA}, and the Part A column of
 Table~\ref{tab:results}. Key numbers: E1 $\tE = 23.5\pm1.1$\dayunit,
 $2.6\sigma$ above OGLE's 20.54\dayunit\ ($2.2\sigma$ with the model bias);
@@ -23,8 +41,8 @@ E2 consistent with OGLE when $\fbl$ is taken from OGLE.}
 \subsection{Part B} \label{sec:results_B}
 With $\tE$ fixed to our Part A value, the grid gives
 $\tO = 2458604.267\pm0.099$ and $\uo = 0.8091\pm0.0023$ (rescaled profile
-intervals; the raw $\dchisq=1$ intervals are $\pm0.023$\dayunit\ and
-$\pm0.0005$). The surface has a single smooth minimum and the two
+intervals; the raw $\dchisq=1$ intervals are $\pm0.017$\dayunit\ and
+$\pm0.0004$). The surface has a single smooth minimum and the two
 parameters are uncorrelated ($\rho = 0.01$), so slice, profile and marginal
 intervals agree (Fig.~\ref{fig:gridB}). The fit, however, is poor:
 $\chisqred = 34.5$. With $\tE = 23.46$\dayunit\ the model is too wide in
@@ -83,7 +101,7 @@ blending, as in OGLE's fit. The fit with the fixed all-season baseline
 agrees with OGLE within $0.6\sigma$. The price of freeing $\tE$ and $\fbl$
 is precision: the error on $\uo$ grows from 0.002 (Part B) to 0.05 because
 the $\uo$--$\tE$--$\fbl$ degeneracy opens up. The data constrain the
-product $\uo\tE = 16.45\pm0.26$\dayunit\ to 1.5\%, while $\tE$ alone is
+product $\uo\tE = 16.47\pm0.32$\dayunit\ to 1.9\%, while $\tE$ alone is
 known to 4.4\%. The marginal intervals of the corner plot are
 slightly narrower than the profile ones (E1: $\tE = 19.36^{+0.82}_{-0.77}$
 against $19.45^{+0.87}_{-0.85}$\dayunit), because beyond about $1\sigma$
@@ -95,7 +113,7 @@ $\Fbase$ we reproduce OGLE: $\tE = 27.17\pm0.83$\dayunit\ and
 $\fbl = 0.319\pm0.019$, within $0.6\sigma$. With $\Fbase$ fitted to the
 2019 data ($\dchisq\approx880$ better), the source is barely blended,
 $\fbl = 0.91^{+0.10}_{-0.09}$, and $\tE = 15.81^{+0.62}_{-0.64}$\dayunit,
-$14\sigma$ from OGLE. Only $\tO$ is the same in every version. The
+$14\sigma$ from OGLE. Only $\tO$ is the same in every version. The 2019 excess is a flat offset over the whole season, not the wings of a longer event (Appendix~\ref{app:sensitivity}). The
 fitted-baseline result is stable to the window ($\tE = 16.0$, 15.8 and
 15.6\dayunit\ for $\pm2$, 3 and $4\,\tE$).
 
@@ -105,7 +123,7 @@ fitted-baseline result and is inconsistent with OGLE's 26.7\dayunit\ at
 about $15\sigma$. \kmt\ covers only the 2019 season, so it cannot test the
 baseline drift itself, but it tests the same-season answer with independent
 telescopes and photometry. For E1, the merged OGLE+\kmt\ set gives
-$\tE = 19.27\pm0.37$\dayunit, 2.3 times tighter than OGLE alone
+$\tE = 19.27\pm0.37$\dayunit, 2.3 times tighter than our OGLE-only Part C fit
 (Fig.~\ref{fig:joint}). Its peak is 1.2\,h earlier than OGLE's model.
 
 %% HERO FIGURE: full page width (figure* spans both columns).

@@ -7,6 +7,20 @@
 \section{Data} \label{sec:data}
 
 \subsection{The OGLE-IV survey} \label{sec:data_ogle}
+%% ---- FACT SHEET (Claude, 2026-12-17): claims + numbers + sources, no prose. ----
+%% - OGLE-IV: 1.3 m Warsaw Telescope, Las Campanas Observatory, Chile;
+%%   32-chip mosaic camera, 1.4 deg^2 field of view, I band
+%%   \citep{Udalski2015}. Photometry by difference image analysis (DIA)
+%%   \citep{Alard1998, Wozniak2000}: fluxes measured on a difference image
+%%   (frame minus reference), which is why f_bl>1 is possible (Intro).
+%% - EWS = Early Warning System: real-time detection + point-lens fit of
+%%   every event, values used as our comparison \citep{Udalski2003}.
+%% - Our two fields are high-cadence: E1 BLG511, E2 BLG512; ~5.3 (E1) and
+%%   ~5.7 (E2) points per night near the peak (diagnostics_block_outlier.json).
+%% - Light curves: 2016-2019, 3354 (E1) and 3883 (E2) epochs; columns
+%%   HJD, I, sigma_I, seeing, sky (Table data).
+%% - "Why it suits our test": dense, continuous sampling of both wings and
+%%   4 seasons of baseline; public; an independent check by KMTNet exists.
 \todo{Telescope (1.3\,m Warsaw Telescope, Las Campanas), camera, field of
 view, cadence (about 5--6 points per night near the peak for both events),
 $I$ band, difference-imaging photometry
@@ -23,6 +37,23 @@ data sets per event). \moa\ data were not used, because the \moa\ server
 was unreachable during this work.
 
 \subsection{Event selection and cleaning} \label{sec:data_selection}
+%% ---- FACT SHEET (Claude, 2026-12-17): claims + numbers + sources, no prose. ----
+%% Screening of the OGLE-IV EWS 2019 table (1526 events), Part A log sec. 4:
+%%  1. cuts: peak inside the bulge season (HJD 2458540-2458770), so no gap
+%%     near the peak; 1.5<=Amax<=4 (low A = flat peak, high A = window too
+%%     short for a parabola); 15<=tE<=100 d (enough points; long events
+%%     risk parallax); I_bl<=18 (small errors) -> 82 events.
+%%  2. per event: points on BOTH sides within +-0.3 u0 tE, baseline points,
+%%     OGLE-model chi2/dof within +-2tE (>=20 = anomaly -> reject:
+%%     0252, 0084, 0148, 0011 had 45-102).
+%%  3. cross-match with KMTNet 2019 list (3303 events, 2 arcsec) -> also
+%%     gives MOA ids. Extra credit: lets us test OGLE with independent data.
+%% Chosen: E1 = 0397: A=1.56, I=15.6, 53 points in +-4.8 d split 27/26,
+%%   2512 baseline points, OGLE chi2/dof 3.9, f_bl=1.000 in OGLE's fit.
+%% E2 = 0888: A=3.25, f_bl=0.325+-0.011 (best-measured blending of all
+%%   candidates, 3%), 34 points in +-2.6 d, all three surveys.
+%% Caveat worth one clause: choosing events with OGLE's own fit biases a
+%%   comparison against OGLE (lab notebook) -> one reason for KMTNet.
 \todo{Short, from the Part A log: screening of the 1526 \ogle\ 2019 EWS
 events by $1.5 \le \Amax \le 4$ and $15 \le \tE \le 100$\dayunit, points
 on both sides of the peak, baseline coverage, and coverage by another
@@ -30,7 +61,7 @@ survey. E1 = \EvOne\ (no significant blending in OGLE's fit), E2 = \EvTwo\
 (blended, $\fbl=0.325$ in OGLE's fit). Magnitudes are converted to flux,
 $F = 10^{-0.4(I-I_0)}$, $\sigma_F = 0.4\ln 10\,F\,\sigma_I$.}
 No points were removed: E1 has 7 points with $|{\rm pull}|>3$, and removing
-the largest one ($5.2\sigma$) moves the Part A $\tE$ by 0.46\dayunit, well
+the largest one ($5.2\sigma$) moves the Part A $\tE$ by 0.40\dayunit, well
 inside its error; the residuals show no significant correlation with
 seeing.
 
