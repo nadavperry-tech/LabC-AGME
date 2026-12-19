@@ -1,0 +1,226 @@
+{
+"OGLE": {
+"n_win": 53,
+"n_left": 27,
+"n_base": 203,
+"removed": 0,
+"n_nights": 10,
+"t0": 2458603.9638,
+"Q": 0.0028,
+"t0_model": 2458604.1323,
+"Q_model": 0.0034,
+"chi2_red": 3.5623,
+"tE_eff": 22.6713,
+"dt0": -0.1685,
+"sig_tE_pairs": 1.1526,
+"sig_t0_pairs": 0.1142,
+"reject_pairs": 0.0,
+"sig_tE_block": 1.3585,
+"sig_t0_block": 0.1378,
+"reject_block": 0.0002,
+"tE_boot_median_block": 22.635
+},
+"KMTA03": {
+"n_win": 72,
+"n_left": 72,
+"n_base": 614,
+"removed": 270,
+"n_nights": 6,
+"excluded": "peak covered on one side only"
+},
+"KMTA43": {
+"n_win": 70,
+"n_left": 70,
+"n_base": 580,
+"removed": 268,
+"n_nights": 5,
+"excluded": "peak covered on one side only"
+},
+"KMTC03": {
+"n_win": 128,
+"n_left": 56,
+"n_base": 507,
+"removed": 230,
+"n_nights": 10,
+"t0": 2458602.5245,
+"Q": 0.0011,
+"t0_model": 2458604.1296,
+"Q_model": 0.0034,
+"chi2_red": 30.7066,
+"tE_eff": 36.0448,
+"dt0": -1.6051,
+"excluded": "window chi2/dof = 30.7 > 20 (photometric systematics)"
+},
+"KMTC43": {
+"n_win": 83,
+"n_left": 32,
+"n_base": 452,
+"removed": 327,
+"n_nights": 10,
+"t0": 2458603.5887,
+"Q": 0.0023,
+"t0_model": 2458604.1317,
+"Q_model": 0.0034,
+"chi2_red": 3.2089,
+"tE_eff": 25.0428,
+"dt0": -0.543,
+"sig_tE_pairs": 1.4589,
+"sig_t0_pairs": 0.1552,
+"reject_pairs": 0.0,
+"sig_tE_block": 3.7323,
+"sig_t0_block": 0.2427,
+"reject_block": 0.0078,
+"tE_boot_median_block": 24.9334
+},
+"KMTS03": {
+"n_win": 113,
+"n_left": 53,
+"n_base": 583,
+"removed": 275,
+"n_nights": 10,
+"t0": 2458603.9694,
+"Q": 0.0032,
+"t0_model": 2458604.1216,
+"Q_model": 0.0035,
+"chi2_red": 3.4439,
+"tE_eff": 21.2216,
+"dt0": -0.1522,
+"sig_tE_pairs": 1.0296,
+"sig_t0_pairs": 0.1024,
+"reject_pairs": 0.0,
+"sig_tE_block": 1.608,
+"sig_t0_block": 0.152,
+"reject_block": 0.0,
+"tE_boot_median_block": 21.2321
+},
+"KMTS43": {
+"n_win": 113,
+"n_left": 54,
+"n_base": 546,
+"removed": 263,
+"n_nights": 10,
+"t0": 2458603.8086,
+"Q": 0.003,
+"t0_model": 2458604.1235,
+"Q_model": 0.0035,
+"chi2_red": 3.8142,
+"tE_eff": 22.2556,
+"dt0": -0.3149,
+"sig_tE_pairs": 1.3107,
+"sig_t0_pairs": 0.1151,
+"reject_pairs": 0.0,
+"sig_tE_block": 1.9658,
+"sig_t0_block": 0.1675,
+"reject_block": 0.001,
+"tE_boot_median_block": 22.488
+},
+"site:KMTC": {
+"tE_eff": 25.0428,
+"sig_tE_block": 3.7323,
+"sig_tE_pairs": 1.4589,
+"fields": [
+"KMTC43"
+],
+"dt0": -0.543,
+"sig_t0_block": 0.2427
+},
+"site:KMTS": {
+"tE_eff": 21.7386,
+"sig_tE_block": 1.7869,
+"sig_tE_pairs": 1.1701,
+"fields": [
+"KMTS03",
+"KMTS43"
+],
+"dt0": -0.2335,
+"sig_t0_block": 0.1598
+},
+"site:OGLE": {
+"tE_eff": 22.6713,
+"sig_tE_block": 1.3585,
+"sig_tE_pairs": 1.1526,
+"dt0": -0.1685,
+"sig_t0_block": 0.1378
+}
+}
+{
+"OGLE": {
+"0.2": 20.319815545887984,
+"0.25": 22.349774373986424,
+"0.3": 22.6712826675657,
+"0.4": 22.6712826675657,
+"0.5": 22.6712826675657
+},
+"KMTC43": {
+"0.2": 62.63260718716566,
+"0.25": 32.20764404487464,
+"0.3": 25.04284142766783,
+"0.4": 23.224786085200815,
+"0.5": 21.82060788418429
+},
+"KMTS03": {
+"0.2": 23.885860089699207,
+"0.25": 20.972925301148464,
+"0.3": 21.221637463021246,
+"0.4": 21.802257928732484,
+"0.5": 21.873144334895926
+},
+"KMTS43": {
+"0.2": 22.574791894596437,
+"0.25": 21.76952711289386,
+"0.3": 22.255577095842746,
+"0.4": 21.123209298574462,
+"0.5": 21.36162424545314
+}
+}
+{
+ "KMT fields (independent, optimistic)": {
+  "names": [
+   "KMTC43",
+   "KMTS03",
+   "KMTS43"
+  ],
+  "mean": 21.977029526078525,
+  "sigma": 1.1806983056426728,
+  "chi2": 0.9155024770231803,
+  "dof": 2,
+  "p": 0.6327048492323972,
+  "birge": 0.6765731582848895,
+  "nsigma_vs_OGLE_model": 1.2185435674401632,
+  "nsigma_vs_parabolaA": 0.903570500226835
+ },
+ "KMT sites (fields fully correlated)": {
+  "names": [
+   "site:KMTC",
+   "site:KMTS"
+  ],
+  "mean": 22.354731464440327,
+  "sigma": 1.6116858359856552,
+  "chi2": 0.6376091030901452,
+  "dof": 1,
+  "p": 0.42457790391610917,
+  "birge": 0.7985042912158614,
+  "nsigma_vs_OGLE_model": 1.127099356565524,
+  "nsigma_vs_parabolaA": 0.5598804351798543
+ },
+ "KMT sites + OGLE": {
+  "names": [
+   "site:KMTC",
+   "site:KMTS",
+   "OGLE"
+  ],
+  "mean": 22.539797162752375,
+  "sigma": 1.0387172499805357,
+  "chi2": 0.6601623523804648,
+  "dof": 2,
+  "p": 0.718865376310815,
+  "birge": 0.574526915113846,
+  "nsigma_vs_OGLE_model": 1.9266677591201657,
+  "nsigma_vs_parabolaA": 0.5966627554426726
+ },
+ "OGLE minus KMT": {
+  "diff": 0.3165512031253712,
+  "sigma": 2.1078485739359225,
+  "nsigma": 0.1501773927404494
+ }
+}

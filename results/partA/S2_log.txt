@@ -1,0 +1,80 @@
+OGLE-2019-BLG-0397 noise x 1.0
+  k=0.10 n= 17 (11L) rej=0.043 relbias0 u0=+0.00% tE=+0.39% t0=+0.000d | std t0=29.587 u0=0.0063 tE=77.45 | rmse tE=77.56 mean tE=24.93 med tE=20.19
+  k=0.15 n= 24 (14L) rej=0.000 relbias0 u0=+0.00% tE=+0.79% t0=-0.002d | std t0=0.222 u0=0.0010 tE=3.90 | rmse tE=4.01 mean tE=21.47 med tE=20.71
+  k=0.20 n= 31 (16L) rej=0.000 relbias0 u0=+0.01% tE=+1.36% t0=-0.001d | std t0=0.120 u0=0.0009 tE=1.48 | rmse tE=1.56 mean tE=21.02 med tE=20.89
+  k=0.25 n= 41 (21L) rej=0.000 relbias0 u0=+0.01% tE=+2.13% t0=+0.002d | std t0=0.077 u0=0.0008 tE=0.77 | rmse tE=0.92 mean tE=21.04 med tE=21.00
+  k=0.30 n= 53 (27L) rej=0.000 relbias0 u0=+0.03% tE=+3.37% t0=+0.005d | std t0=0.053 u0=0.0007 tE=0.42 | rmse tE=0.82 mean tE=21.25 med tE=21.23
+  k=0.35 n= 53 (27L) rej=0.000 relbias0 u0=+0.03% tE=+3.37% t0=+0.005d | std t0=0.053 u0=0.0007 tE=0.42 | rmse tE=0.82 mean tE=21.25 med tE=21.23
+  k=0.40 n= 53 (27L) rej=0.000 relbias0 u0=+0.03% tE=+3.37% t0=+0.005d | std t0=0.053 u0=0.0007 tE=0.42 | rmse tE=0.82 mean tE=21.25 med tE=21.23
+  k=0.45 n= 53 (27L) rej=0.000 relbias0 u0=+0.03% tE=+3.37% t0=+0.005d | std t0=0.053 u0=0.0007 tE=0.42 | rmse tE=0.82 mean tE=21.25 med tE=21.23
+  k=0.50 n= 53 (27L) rej=0.000 relbias0 u0=+0.03% tE=+3.37% t0=+0.005d | std t0=0.053 u0=0.0007 tE=0.42 | rmse tE=0.82 mean tE=21.25 med tE=21.23
+  k=0.55 n= 61 (31L) rej=0.000 relbias0 u0=+0.24% tE=+11.22% t0=+0.013d | std t0=0.041 u0=0.0005 tE=0.16 | rmse tE=2.31 mean tE=22.84 med tE=22.84
+  k=0.60 n= 69 (36L) rej=0.000 relbias0 u0=+0.29% tE=+13.18% t0=-0.002d | std t0=0.033 u0=0.0005 tE=0.11 | rmse tE=2.71 mean tE=23.24 med tE=23.24
+  k=0.65 n= 77 (40L) rej=0.000 relbias0 u0=+0.34% tE=+14.43% t0=-0.015d | std t0=0.027 u0=0.0005 tE=0.09 | rmse tE=2.96 mean tE=23.50 med tE=23.50
+  k=0.70 n= 83 (40L) rej=0.000 relbias0 u0=+0.39% tE=+15.46% t0=+0.040d | std t0=0.025 u0=0.0005 tE=0.07 | rmse tE=3.17 mean tE=23.71 med tE=23.71
+  k=0.75 n= 91 (43L) rej=0.000 relbias0 u0=+0.50% tE=+17.49% t0=+0.042d | std t0=0.022 u0=0.0005 tE=0.06 | rmse tE=3.59 mean tE=24.13 med tE=24.13
+  k=0.80 n=101 (47L) rej=0.000 relbias0 u0=+0.71% tE=+20.24% t0=+0.033d | std t0=0.020 u0=0.0005 tE=0.05 | rmse tE=4.16 mean tE=24.69 med tE=24.69
+  k=0.85 n=108 (51L) rej=0.000 relbias0 u0=+0.89% tE=+22.35% t0=-0.010d | std t0=0.018 u0=0.0005 tE=0.04 | rmse tE=4.59 mean tE=25.13 med tE=25.13
+  k=0.90 n=116 (56L) rej=0.000 relbias0 u0=+1.08% tE=+24.45% t0=-0.087d | std t0=0.016 u0=0.0005 tE=0.04 | rmse tE=5.02 mean tE=25.56 med tE=25.56
+  k=0.95 n=123 (57L) rej=0.000 relbias0 u0=+1.28% tE=+26.11% t0=-0.029d | std t0=0.016 u0=0.0005 tE=0.04 | rmse tE=5.36 mean tE=25.90 med tE=25.90
+  k=1.00 n=131 (60L) rej=0.000 relbias0 u0=+1.53% tE=+28.08% t0=-0.021d | std t0=0.015 u0=0.0004 tE=0.03 | rmse tE=5.77 mean tE=26.30 med tE=26.30
+OGLE-2019-BLG-0397 noise x 1.89
+  k=0.10 n= 17 (11L) rej=0.181 relbias0 u0=+0.00% tE=+0.39% t0=+0.000d | std t0=10.837 u0=0.0072 tE=32.67 | rmse tE=32.85 mean tE=24.00 med tE=18.23
+  k=0.15 n= 24 (14L) rej=0.029 relbias0 u0=+0.00% tE=+0.79% t0=-0.002d | std t0=2.350 u0=0.0021 tE=17.67 | rmse tE=18.01 mean tE=24.02 med tE=20.53
+  k=0.20 n= 31 (16L) rej=0.000 relbias0 u0=+0.01% tE=+1.36% t0=-0.001d | std t0=0.261 u0=0.0016 tE=3.39 | rmse tE=3.54 mean tE=21.57 med tE=20.95
+  k=0.25 n= 41 (21L) rej=0.000 relbias0 u0=+0.01% tE=+2.13% t0=+0.002d | std t0=0.149 u0=0.0015 tE=1.51 | rmse tE=1.65 mean tE=21.19 med tE=21.02
+  k=0.30 n= 53 (27L) rej=0.000 relbias0 u0=+0.03% tE=+3.37% t0=+0.005d | std t0=0.101 u0=0.0013 tE=0.80 | rmse tE=1.09 mean tE=21.28 med tE=21.23
+  k=0.35 n= 53 (27L) rej=0.000 relbias0 u0=+0.03% tE=+3.37% t0=+0.005d | std t0=0.101 u0=0.0013 tE=0.80 | rmse tE=1.09 mean tE=21.28 med tE=21.23
+  k=0.40 n= 53 (27L) rej=0.000 relbias0 u0=+0.03% tE=+3.37% t0=+0.005d | std t0=0.101 u0=0.0013 tE=0.80 | rmse tE=1.09 mean tE=21.28 med tE=21.23
+  k=0.45 n= 53 (27L) rej=0.000 relbias0 u0=+0.03% tE=+3.37% t0=+0.005d | std t0=0.101 u0=0.0013 tE=0.80 | rmse tE=1.09 mean tE=21.28 med tE=21.23
+  k=0.50 n= 53 (27L) rej=0.000 relbias0 u0=+0.03% tE=+3.37% t0=+0.005d | std t0=0.101 u0=0.0013 tE=0.80 | rmse tE=1.09 mean tE=21.28 med tE=21.23
+  k=0.55 n= 61 (31L) rej=0.000 relbias0 u0=+0.24% tE=+11.22% t0=+0.013d | std t0=0.078 u0=0.0010 tE=0.31 | rmse tE=2.33 mean tE=22.85 med tE=22.84
+  k=0.60 n= 69 (36L) rej=0.000 relbias0 u0=+0.29% tE=+13.18% t0=-0.002d | std t0=0.062 u0=0.0010 tE=0.20 | rmse tE=2.71 mean tE=23.25 med tE=23.24
+  k=0.65 n= 77 (40L) rej=0.000 relbias0 u0=+0.34% tE=+14.43% t0=-0.015d | std t0=0.051 u0=0.0009 tE=0.16 | rmse tE=2.97 mean tE=23.50 med tE=23.50
+  k=0.70 n= 83 (40L) rej=0.000 relbias0 u0=+0.39% tE=+15.46% t0=+0.040d | std t0=0.047 u0=0.0009 tE=0.14 | rmse tE=3.18 mean tE=23.71 med tE=23.71
+  k=0.75 n= 91 (43L) rej=0.000 relbias0 u0=+0.50% tE=+17.49% t0=+0.042d | std t0=0.041 u0=0.0009 tE=0.12 | rmse tE=3.60 mean tE=24.13 med tE=24.13
+  k=0.80 n=101 (47L) rej=0.000 relbias0 u0=+0.71% tE=+20.24% t0=+0.033d | std t0=0.037 u0=0.0009 tE=0.10 | rmse tE=4.16 mean tE=24.70 med tE=24.69
+  k=0.85 n=108 (51L) rej=0.000 relbias0 u0=+0.89% tE=+22.35% t0=-0.010d | std t0=0.034 u0=0.0009 tE=0.08 | rmse tE=4.59 mean tE=25.13 med tE=25.13
+  k=0.90 n=116 (56L) rej=0.000 relbias0 u0=+1.08% tE=+24.45% t0=-0.087d | std t0=0.031 u0=0.0009 tE=0.07 | rmse tE=5.02 mean tE=25.56 med tE=25.56
+  k=0.95 n=123 (57L) rej=0.000 relbias0 u0=+1.28% tE=+26.11% t0=-0.029d | std t0=0.030 u0=0.0009 tE=0.07 | rmse tE=5.36 mean tE=25.90 med tE=25.90
+  k=1.00 n=131 (60L) rej=0.000 relbias0 u0=+1.53% tE=+28.08% t0=-0.021d | std t0=0.029 u0=0.0008 tE=0.06 | rmse tE=5.77 mean tE=26.30 med tE=26.30
+OGLE-2019-BLG-0888 noise x 1.0
+  k=0.10 n= 15 ( 7L) rej=0.383 relbias0 u0=+0.00% tE=+0.30% t0=+0.000d | std t0=10.730 u0=0.0051 tE=112.12 | rmse tE=112.14 mean tE=23.70 med tE=15.68
+  k=0.15 n= 15 ( 7L) rej=0.383 relbias0 u0=+0.00% tE=+0.30% t0=+0.000d | std t0=10.730 u0=0.0051 tE=112.12 | rmse tE=112.14 mean tE=23.70 med tE=15.68
+  k=0.20 n= 29 (14L) rej=0.000 relbias0 u0=+0.00% tE=+1.40% t0=+0.000d | std t0=0.158 u0=0.0009 tE=5.19 | rmse tE=5.35 mean tE=27.99 med tE=27.05
+  k=0.25 n= 30 (14L) rej=0.000 relbias0 u0=+0.01% tE=+1.43% t0=+0.000d | std t0=0.165 u0=0.0009 tE=5.27 | rmse tE=5.43 mean tE=27.96 med tE=27.06
+  k=0.30 n= 34 (14L) rej=0.000 relbias0 u0=+0.03% tE=+2.95% t0=+0.004d | std t0=0.137 u0=0.0008 tE=2.35 | rmse tE=2.59 mean tE=27.77 med tE=27.50
+  k=0.35 n= 38 (15L) rej=0.000 relbias0 u0=+0.03% tE=+3.45% t0=+0.002d | std t0=0.108 u0=0.0007 tE=1.68 | rmse tE=2.00 mean tE=27.75 med tE=27.59
+  k=0.40 n= 40 (17L) rej=0.000 relbias0 u0=+0.05% tE=+4.88% t0=-0.022d | std t0=0.067 u0=0.0007 tE=0.97 | rmse tE=1.66 mean tE=28.02 med tE=27.99
+  k=0.45 n= 45 (21L) rej=0.000 relbias0 u0=+0.07% tE=+5.54% t0=-0.024d | std t0=0.057 u0=0.0007 tE=0.76 | rmse tE=1.68 mean tE=28.19 med tE=28.15
+  k=0.50 n= 45 (21L) rej=0.000 relbias0 u0=+0.07% tE=+5.54% t0=-0.024d | std t0=0.057 u0=0.0007 tE=0.76 | rmse tE=1.68 mean tE=28.19 med tE=28.15
+  k=0.55 n= 45 (21L) rej=0.000 relbias0 u0=+0.07% tE=+5.54% t0=-0.024d | std t0=0.057 u0=0.0007 tE=0.76 | rmse tE=1.68 mean tE=28.19 med tE=28.15
+  k=0.60 n= 45 (21L) rej=0.000 relbias0 u0=+0.07% tE=+5.54% t0=-0.024d | std t0=0.057 u0=0.0007 tE=0.76 | rmse tE=1.68 mean tE=28.19 med tE=28.15
+  k=0.65 n= 50 (24L) rej=0.000 relbias0 u0=+0.40% tE=+12.93% t0=+0.019d | std t0=0.050 u0=0.0006 tE=0.44 | rmse tE=3.49 mean tE=30.14 med tE=30.13
+  k=0.70 n= 54 (25L) rej=0.000 relbias0 u0=+0.45% tE=+14.14% t0=+0.033d | std t0=0.043 u0=0.0005 tE=0.33 | rmse tE=3.80 mean tE=30.46 med tE=30.47
+  k=0.75 n= 54 (25L) rej=0.000 relbias0 u0=+0.45% tE=+14.14% t0=+0.033d | std t0=0.043 u0=0.0005 tE=0.33 | rmse tE=3.80 mean tE=30.46 med tE=30.47
+  k=0.80 n= 65 (29L) rej=0.000 relbias0 u0=+0.67% tE=+18.58% t0=+0.030d | std t0=0.034 u0=0.0005 tE=0.21 | rmse tE=4.97 mean tE=31.64 med tE=31.64
+  k=0.85 n= 65 (29L) rej=0.000 relbias0 u0=+0.67% tE=+18.58% t0=+0.030d | std t0=0.034 u0=0.0005 tE=0.21 | rmse tE=4.97 mean tE=31.64 med tE=31.64
+  k=0.90 n= 78 (36L) rej=0.000 relbias0 u0=+1.00% tE=+23.49% t0=-0.001d | std t0=0.026 u0=0.0005 tE=0.14 | rmse tE=6.27 mean tE=32.95 med tE=32.95
+  k=0.95 n= 79 (36L) rej=0.000 relbias0 u0=+1.01% tE=+23.65% t0=+0.005d | std t0=0.026 u0=0.0005 tE=0.14 | rmse tE=6.31 mean tE=32.99 med tE=32.99
+  k=1.00 n= 84 (36L) rej=0.000 relbias0 u0=+1.18% tE=+25.07% t0=+0.055d | std t0=0.025 u0=0.0005 tE=0.13 | rmse tE=6.69 mean tE=33.37 med tE=33.37
+OGLE-2019-BLG-0888 noise x 1.32
+  k=0.10 n= 15 ( 7L) rej=0.405 relbias0 u0=+0.00% tE=+0.30% t0=+0.000d | std t0=12.782 u0=0.0072 tE=127.79 | rmse tE=127.82 mean tE=23.16 med tE=13.94
+  k=0.15 n= 15 ( 7L) rej=0.405 relbias0 u0=+0.00% tE=+0.30% t0=+0.000d | std t0=12.782 u0=0.0072 tE=127.79 | rmse tE=127.82 mean tE=23.16 med tE=13.94
+  k=0.20 n= 29 (14L) rej=0.004 relbias0 u0=+0.00% tE=+1.40% t0=+0.000d | std t0=3.688 u0=0.0013 tE=33.38 | rmse tE=33.49 mean tE=29.47 med tE=27.01
+  k=0.25 n= 30 (14L) rej=0.002 relbias0 u0=+0.01% tE=+1.43% t0=+0.000d | std t0=0.657 u0=0.0012 tE=10.11 | rmse tE=10.36 mean tE=28.95 med tE=27.05
+  k=0.30 n= 34 (14L) rej=0.000 relbias0 u0=+0.03% tE=+2.95% t0=+0.004d | std t0=0.197 u0=0.0010 tE=3.32 | rmse tE=3.58 mean tE=28.02 med tE=27.51
+  k=0.35 n= 38 (15L) rej=0.000 relbias0 u0=+0.03% tE=+3.45% t0=+0.002d | std t0=0.148 u0=0.0010 tE=2.30 | rmse tE=2.59 mean tE=27.88 med tE=27.58
+  k=0.40 n= 40 (17L) rej=0.000 relbias0 u0=+0.05% tE=+4.88% t0=-0.022d | std t0=0.089 u0=0.0009 tE=1.29 | rmse tE=1.89 mean tE=28.06 med tE=27.99
+  k=0.45 n= 45 (21L) rej=0.000 relbias0 u0=+0.07% tE=+5.54% t0=-0.024d | std t0=0.076 u0=0.0009 tE=1.00 | rmse tE=1.83 mean tE=28.21 med tE=28.15
+  k=0.50 n= 45 (21L) rej=0.000 relbias0 u0=+0.07% tE=+5.54% t0=-0.024d | std t0=0.076 u0=0.0009 tE=1.00 | rmse tE=1.83 mean tE=28.21 med tE=28.15
+  k=0.55 n= 45 (21L) rej=0.000 relbias0 u0=+0.07% tE=+5.54% t0=-0.024d | std t0=0.076 u0=0.0009 tE=1.00 | rmse tE=1.83 mean tE=28.21 med tE=28.15
+  k=0.60 n= 45 (21L) rej=0.000 relbias0 u0=+0.07% tE=+5.54% t0=-0.024d | std t0=0.076 u0=0.0009 tE=1.00 | rmse tE=1.83 mean tE=28.21 med tE=28.15
+  k=0.65 n= 50 (24L) rej=0.000 relbias0 u0=+0.40% tE=+12.93% t0=+0.019d | std t0=0.066 u0=0.0008 tE=0.58 | rmse tE=3.52 mean tE=30.15 med tE=30.13
+  k=0.70 n= 54 (25L) rej=0.000 relbias0 u0=+0.45% tE=+14.14% t0=+0.033d | std t0=0.057 u0=0.0007 tE=0.43 | rmse tE=3.81 mean tE=30.47 med tE=30.47
+  k=0.75 n= 54 (25L) rej=0.000 relbias0 u0=+0.45% tE=+14.14% t0=+0.033d | std t0=0.057 u0=0.0007 tE=0.43 | rmse tE=3.81 mean tE=30.47 med tE=30.47
+  k=0.80 n= 65 (29L) rej=0.000 relbias0 u0=+0.67% tE=+18.58% t0=+0.030d | std t0=0.045 u0=0.0007 tE=0.28 | rmse tE=4.97 mean tE=31.65 med tE=31.64
+  k=0.85 n= 65 (29L) rej=0.000 relbias0 u0=+0.67% tE=+18.58% t0=+0.030d | std t0=0.045 u0=0.0007 tE=0.28 | rmse tE=4.97 mean tE=31.65 med tE=31.64
+  k=0.90 n= 78 (36L) rej=0.000 relbias0 u0=+1.00% tE=+23.49% t0=-0.001d | std t0=0.035 u0=0.0007 tE=0.19 | rmse tE=6.28 mean tE=32.96 med tE=32.95
+  k=0.95 n= 79 (36L) rej=0.000 relbias0 u0=+1.01% tE=+23.65% t0=+0.005d | std t0=0.034 u0=0.0007 tE=0.19 | rmse tE=6.32 mean tE=33.00 med tE=32.99
+  k=1.00 n= 84 (36L) rej=0.000 relbias0 u0=+1.18% tE=+25.07% t0=+0.055d | std t0=0.033 u0=0.0007 tE=0.17 | rmse tE=6.69 mean tE=33.37 med tE=33.37
