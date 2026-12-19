@@ -1,0 +1,72 @@
+\providecommand{\nolinenumbers}{}\providecommand{\endnolinenumbers}{}
+\begin{figure*}[t!]
+\centering
+\begin{nolinenumbers}
+\begin{tikzpicture}[
+    node distance=3.5mm and 4mm,
+    box/.style={draw=black!60, rounded corners=2pt, align=center,
+                font=\footnotesize, inner sep=3pt, text width=#1},
+    box/.default=4.9cm,
+    data/.style={box=#1, fill=blue!6},
+    data/.default=4.9cm,
+    fit/.style={box=#1, fill=orange!10},
+    fit/.default=4.9cm,
+    check/.style={box=#1, fill=green!8},
+    check/.default=4.9cm,
+    phys/.style={box=#1, fill=violet!8},
+    phys/.default=4.9cm,
+    arr/.style={-{Stealth[length=2mm]}, semithick, black!70},
+    dashedarr/.style={arr, dashed},
+]
+\node[data=15.5cm] (data) {\textbf{Data:} OGLE-IV EWS photometry (HJD, $I$, $\sigma_I$) $\to$ flux $F$, $\sigma_F$\\
+    E1 = OGLE-2019-BLG-0397, E2 = OGLE-2019-BLG-0888\\
+    \textbf{Baseline and windows:} $F_{\rm base}$ from out-of-event seasons;\; fit windows around $t_0$};
+
+\node[fit, below=6mm of data] (B) {\textbf{Part B} (E1)\\
+    2D grid $(t_0,u_0)$, $f_{\rm bl}=1$,\\ $t_{\rm E}$ fixed to Part A\\
+    nested refinement to $41^2$};
+\node[fit, left=of B] (A) {\textbf{Part A} (E1, E2)\\
+    parabola to the peak, linear $\chi^2$\\
+    pairs bootstrap, $2\times10^4$ resamplings\\
+    $\to t_0, u_0, t_{\rm E}$};
+\node[fit, right=of B] (C) {\textbf{Part C} (E1, E2)\\
+    4D grid $(t_0,u_0,t_{\rm E},f_{\rm bl})$\\
+    $F_{\rm base}$ solved in closed form\\
+    nested $15^4\to21^4\to41^4$};
+
+\node[check, below=of B] (val) {\textbf{Validation}\\
+    simulated curves on the real cadence\\
+    bias, coverage, $\chi^2_{\rm red}$ error rescaling};
+\node[check, below=of C] (deg) {\textbf{Degeneracy-aligned grids}\\
+    profiles along the Hessian axes\\
+    rotated $35^4$ grid for the corner plot\\
+    checks: exact 3D grid, least squares};
+\node[data] (kmt) at (val -| A) {\textbf{KMTNet} (pySIS photometry)\\
+    independent check of $t_{\rm E}$,\\ joint OGLE+KMTNet fit};
+
+\coordinate (AB) at ($(A)!0.5!(B)$);
+\node[phys=10.2cm, anchor=north] (D) at ([yshift=-6mm] deg.south -| AB) {\textbf{Part D: physical parameters}\\
+    annual parallax (injection test, $\boldsymbol{\pi}_{\rm E}$ grid)\\
+    Galactic-model Monte Carlo $\to M_{\rm L}, D_{\rm L}$;\; blend-light limit};
+\node[data] (out) at (D -| C) {\textbf{Comparison with OGLE}\\ ($N\sigma$) and interpretation};
+
+\draw[arr] (data.south -| A) -- (A.north);
+\draw[arr] (data.south -| B) -- (B.north);
+\draw[arr] (data.south -| C) -- (C.north);
+\draw[arr] (A) -- node[above, font=\scriptsize]{$t_{\rm E}$} (B);
+\draw[arr] (B) -- (val);
+\draw[arr] (C) -- (deg);
+\draw[dashedarr] (val) -- (deg);
+\draw[arr] (val.south) -- (val.south |- D.north);
+\draw[arr] (deg.south) -- ++(0,-2.5mm) -| ([xshift=-8mm] D.north east);
+\draw[dashedarr] (kmt.south) -- (kmt.south |- D.north);
+\draw[arr] (D) -- (out);
+\end{tikzpicture}
+\end{nolinenumbers}
+\caption{Analysis pipeline. Orange boxes are the fits of Parts A--C, green boxes the
+checks applied to them, violet the physical interpretation (Part D) and blue the data.
+Dashed arrows mark cross-checks: the simulations of Part B justify the
+$\chi^2_{\rm red}$ error rescaling also used in Part C, and the KMTNet light curves test
+$t_{\rm E}$ independently of OGLE.}
+\label{fig:flowchart}
+\end{figure*}

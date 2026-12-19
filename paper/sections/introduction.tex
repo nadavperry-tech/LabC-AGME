@@ -1,0 +1,90 @@
+\section{Introduction} \label{sec:intro}
+
+\subsection{Gravitational microlensing surveys} \label{sec:intro_context}
+General relativity predicts that light is deflected by mass
+\citep{Einstein1936}. When a foreground star passes close to the line of
+sight to a background star, this deflection magnifies the background star
+for a period of days to months, an effect known as gravitational
+microlensing \citep{Paczynski1986}.
+
+Because the probability that a given star is lensed at any time is very
+small, of order $10^{-6}$, surveys must monitor millions of stars toward
+the Galactic bulge every night \citep{Paczynski1986, Mao2012}. The OGLE
+survey has done so since 1992 and, in its fourth phase, OGLE-IV, detects
+thousands of events per year \citep{Udalski2015}. The bulge is also
+monitored by \kmt, three telescopes on three continents that observe it
+almost continuously \citep{Kim2016}, and by MOA in New Zealand
+\citep{Bond2001}. Microlensing detects objects through their mass rather
+than their light, which makes it a tool for finding planets, stellar
+remnants and other faint or dark objects \citep{Gaudi2012}.
+
+\subsection{Point-source point-lens model with blending} \label{sec:intro_model}
+
+The magnification of a point source by a point lens depends only on the
+projected lens--source separation $u$, in units of the angular Einstein
+radius \citep{Paczynski1986}:
+\begin{equation}
+    A(u) = \frac{u^{2}+2}{u\sqrt{u^{2}+4}} ,
+    \label{eq:magnification}
+\end{equation}
+where, for rectilinear relative motion,
+\begin{equation}
+    u^{2}(t) = \uo^{2} + \left(\frac{t-\tO}{\tE}\right)^{2} .
+    \label{eq:u_of_t}
+\end{equation}
+Here $\uo$ is the impact parameter, $\tO$ the time of closest approach and
+$\tE$ the Einstein time scale. Light from unresolved stars that are not
+magnified (blending) dilutes the signal, so the observed flux is
+\begin{equation}
+    F(t) = \Fbase \left[\, \fbl\, A(u) + 1 - \fbl \,\right] ,
+    \label{eq:flux_model}
+\end{equation}
+with $\Fbase$ the baseline flux and $\fbl$ the fraction of it that comes
+from the lensed source. In difference-imaging photometry the baseline is
+measured against a reference image, so a fitted $\fbl$ slightly above 1 is
+possible and is not unphysical; we therefore allow $\fbl>1$ in the fits.
+
+The time scale connects the light curve to the lens \citep{Gould2000}:
+\begin{equation}
+    \tE = \frac{\theta_{\rm E}}{\mu_{\rm rel}} , \qquad
+    \theta_{\rm E}^{2} = \kappa\, \ML\, \pi_{\rm rel} ,
+    \label{eq:tE_phys}
+\end{equation}
+where $\theta_{\rm E}$ is the angular Einstein radius, $\mu_{\rm rel}$ the
+relative lens--source proper motion, $\ML$ the lens mass, and
+\begin{equation}
+    \kappa = \frac{4G}{c^{2}\,{\rm au}} \simeq 8.14\,\frac{\rm mas}{\Msun} , \qquad
+    \pi_{\rm rel} = {\rm au}\left(\frac{1}{\DL} - \frac{1}{\DS}\right) ,
+    \label{eq:kappa_pirel}
+\end{equation}
+with $\DL$ and $\DS$ the lens and source distances. A single $\tE$
+therefore mixes the lens mass, its distance and the relative proper
+motion. The orbital motion of the Earth adds a second observable, the
+microlens parallax $\boldsymbol{\pi}_{\rm E}$, a vector along
+$\boldsymbol{\mu}_{\rm rel}$ of length
+\begin{equation}
+    \pi_{\rm E} = \frac{\pi_{\rm rel}}{\theta_{\rm E}} ,
+    \label{eq:piE}
+\end{equation}
+which bends the straight trajectory of Eq.~(\ref{eq:u_of_t}) and makes the
+light curve asymmetric \citep{Gould2004}.
+
+\subsection{This work} \label{sec:intro_thiswork}
+Surveys such as OGLE publish an automatic model fit for every event
+\citep{Udalski2003}, and these parameters are widely used as input for
+further studies. The errors of these fits, however, are formal,
+difference-imaging photometry is affected by systematic errors
+\citep{Skowron2016}, and blending is a known source of bias in survey
+photometry \citep{Smith2007}. It is therefore not
+clear how reliable the published parameters are, especially for blended
+events.
+
+In this paper we analyse two OGLE-IV events independently, one without
+blending (E1) and one with blending (E2); OGLE's parameters are used only
+to set up the two simpler first steps (the peak window and the blending),
+and our final four-parameter fits use none of them as input. We start from a parabolic fit to the peak, continue with
+two- and four-dimensional grid searches, compare the results with
+\kmt\ data, and finally infer the mass and distance of the lens.
+Section~\ref{sec:data} describes the data, Section~\ref{sec:methods} the
+methods, Section~\ref{sec:results} the results, and
+Section~\ref{sec:conclusions} our conclusions.

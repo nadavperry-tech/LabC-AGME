@@ -1,0 +1,123 @@
+\documentclass[twocolumn]{aastex701}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{bm}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\dbltopfraction}{0.9}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.75}
+\renewcommand{\dblfloatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{dbltopnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+
+\newcommand{\tE}{t_{\rm E}}
+\newcommand{\tO}{t_{0}}
+\newcommand{\uo}{u_{0}}
+\newcommand{\fbl}{f_{\rm bl}}
+\newcommand{\Fbase}{F_{\rm base}}
+\newcommand{\Amax}{A_{\rm max}}
+\newcommand{\chisq}{\chi^{2}}
+\newcommand{\chisqmin}{\chi^{2}_{\rm min}}
+\newcommand{\chisqred}{\chi^{2}_{\rm red}}
+\newcommand{\dchisq}{\Delta\chi^{2}}
+\newcommand{\ML}{M_{\rm L}}
+\newcommand{\DL}{D_{\rm L}}
+\newcommand{\DS}{D_{\rm S}}
+\newcommand{\Nsig}{N_{\sigma}}
+\newcommand{\dayunit}{\,{\rm d}}
+\newcommand{\Msun}{M_{\odot}}
+
+\newcommand{\EvOne}{OGLE-2019-BLG-0397}
+\newcommand{\EvTwo}{OGLE-2019-BLG-0888}
+
+\newcommand{\ogle}{OGLE-IV}
+\newcommand{\kmt}{KMTNet}
+\newcommand{\moa}{MOA}
+
+\newcommand{\repourl}{\url{https://github.com/nadavperry-tech/LabC-AGME}}
+
+\shorttitle{Baseline Drift and Microlensing Time Scales}
+\shortauthors{Elimeleh, Perry, \& Gandelman}
+\newcommand{\nm}[1]{\NoCaseChange{\textup{#1}}}
+\providecommand{\andname}{and}
+\renewcommand{\andname}{\textup{and}}
+\begin{document}
+
+\title{A 2\% Baseline Drift Changes a Microlensing Time Scale by a
+       Factor of 1.7: Independent Fits of Two OGLE-IV Events}
+
+\author{\nm{Elad Elimeleh}}
+\altaffiliation{These authors contributed equally to this work.}
+\affiliation{Department of Physics, Tel Aviv University, Tel Aviv, Israel}
+\email{eladelimeleh@mail.tau.ac.il}
+
+\author{\nm{Nadav Perry}}
+\altaffiliation{These authors contributed equally to this work.}
+\affiliation{Department of Physics, Tel Aviv University, Tel Aviv, Israel}
+\email{nadavperry@mail.tau.ac.il}
+
+\author{\nm{Sara P. Gandelman}}
+\altaffiliation{Corresponding author: sarag@mail.tau.ac.il}
+\affiliation{Department of Physics, Tel Aviv University, Tel Aviv, Israel}
+\email{sarag@mail.tau.ac.il}
+
+\begin{abstract}
+We analyse two OGLE-IV microlensing events from 2019, one without and one
+with blending, independently of OGLE's fits; our final fits use no OGLE
+parameter as input. We fit a parabola to the peak with bootstrap errors, then search
+two- and four-dimensional parameter grids, compare with \kmt\ data, and
+infer the lens mass and distance with a Galactic model. For the unblended
+event, all parameters agree with OGLE within $1.3\sigma$. For the blended
+event, a baseline fitted to the event's own season gives
+$\tE = 15.8\pm0.6$\dayunit\ and almost no blending, $14\sigma$ from OGLE's
+26.7\dayunit; independent \kmt\ photometry confirms this result
+($15.9\pm0.6$\dayunit). Both lenses are most likely M dwarfs of about
+$0.3\,\Msun$ at 6--8\,kpc, in the bulge or the inner disk, and the baseline choice alone changes
+the inferred mass of the blended event by a factor of 1.5.
+\end{abstract}
+
+\keywords{\uat{Gravitational microlensing}{672} ---
+          \uat{Light curves}{918} ---
+          \uat{Astrostatistics techniques}{1886}}
+
+\input{sections/introduction}
+\input{sections/data}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/conclusions}
+
+\begin{contribution}
+E.E. and N.P. contributed equally to the data analysis and the writing
+of this paper. S.P.G. supervised the project.
+\end{contribution}
+
+\begin{acknowledgments}
+We thank the OGLE collaboration for making their photometry public.
+This research has made use of the KMTNet system operated by the Korea
+Astronomy and Space Science Institute (KASI) at three host sites of CTIO in
+Chile, SAAO in South Africa, and SSO in Australia. Data transfer from the
+host site to KASI was supported by the Korea Research Environment Open
+NETwork (KREONET). We thank the course teaching assistant for guidance
+throughout this project.
+\end{acknowledgments}
+
+\software{NumPy \citep{Harris2020},
+          SciPy \citep{Virtanen2020},
+          Matplotlib \citep{Hunter2007},
+          Astropy \citep{Astropy2022},
+          corner \citep{ForemanMackey2016}}
+
+\appendix
+\input{sections/appendix}
+
+\bibliography{references}{}
+\bibliographystyle{aasjournalv7}
+
+\end{document}

@@ -1,0 +1,56 @@
+\section{Data} \label{sec:data}
+
+\subsection{The OGLE-IV survey} \label{sec:data_ogle}
+OGLE-IV observes the Galactic bulge with the 1.3\,m Warsaw Telescope at
+Las Campanas Observatory, Chile, using a 32-CCD mosaic camera with a
+1.4\,deg$^2$ field of view ($0.26''$ per pixel), mostly in the $I$ band
+\citep{Udalski2015}. Both events lie in high-cadence fields (BLG511 and
+BLG512) and were observed 5--6 times per night near the peak; their light
+curves cover 2016--2019, with 3354 (E1) and 3883 (E2) epochs, of which 826
+and 828 fall in the 2019 season. The photometry is obtained by difference
+imaging \citep{Alard1998, Wozniak2000}. For every event, the Early Warning
+System publishes both the light curve and a point-lens model fit
+\citep{Udalski2003}, so we can compare our parameters with OGLE's one by
+one.
+
+\subsection{Additional surveys} \label{sec:data_other}
+Both events were also observed by the Korea Microlensing Telescope Network
+\citep[\kmt;][]{Kim2016}: three identical 1.6\,m telescopes at CTIO
+(Chile), SAAO (South Africa) and SSO (Australia), each with a 4\,deg$^2$
+camera ($0.40''$ per pixel), so that the bulge can be observed almost
+continuously. E1 is KMT-2019-BLG-2433 (also MOA-2019-BLG-113) and E2 is
+KMT-2019-BLG-1167 (also MOA-2019-BLG-269). Both lie in the overlapping
+fields BLG03 and BLG43, so each site gives two light curves: six data sets
+per event, with about 2400 points each in the 2019 season and about 60
+points per day near the peak in total. We use the public $I$-band light
+curves reduced with pySIS \citep{Albrow2009}, a difference-imaging
+pipeline. \moa\ data were not used, because the \moa\ server was
+unreachable during this work.
+
+\subsection{Event selection and cleaning} \label{sec:data_selection}
+From the 1526 OGLE-IV events of 2019 we first kept those whose peak lies
+inside the bulge season, so that no seasonal gap falls near the peak, with
+$1.5 \le \Amax \le 4$ (a flatter peak gives a poorly measured curvature, a
+sharper one too short a window for a parabola), $15 \le \tE \le
+100$\dayunit\ (enough points near the peak, and little risk of parallax
+distortion) and a baseline brighter than $I = 18$ (small photometric
+errors). Of the 82 events left, we kept those with data on both sides of
+the peak, good baseline coverage, no sign of an anomaly in OGLE's fit
+($\chisqred < 20$ within $\pm2\tE$ of the peak, which rejected four
+events), and coverage by at least one other survey. We chose two events: E1 = \EvOne, for which OGLE's fit
+shows no significant blending, and E2 = \EvTwo, which is blended
+($\fbl = 0.325$ in OGLE's fit). Magnitudes are converted to flux as
+$F = 10^{-0.4(I - I_0)}$, with $\sigma_F = 0.4\ln10\,F\,\sigma_I$; $I_0$ is
+OGLE's baseline magnitude, which only sets the flux unit ($\Fbase$ is
+fitted).
+No points were removed: E1 has 7 points with $|{\rm pull}|>3$, and removing
+the largest one ($5.2\sigma$) moves the Part A $\tE$ by 0.40\dayunit, well
+inside its error; the residuals show no significant correlation with
+seeing.
+
+\input{tables/data_table_abridged}
+
+Table~\ref{tab:data} shows the form of the photometry: time (HJD), $I$
+magnitude, its error, and the seeing and sky level of each frame. The full
+OGLE light curves, the \kmt\ data and all the analysis code are available
+at \repourl.

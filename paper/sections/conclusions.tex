@@ -1,0 +1,58 @@
+\section{Conclusions} \label{sec:conclusions}
+
+Near the peak, the parabola recovers $\tO$ and $\uo$ within $1.4\sigma$ of
+OGLE's values. The time scale, however, comes out high: for E1 we find
+$\tE = 23.5\pm1.1$\dayunit, against OGLE's 20.5\dayunit. About 0.7\dayunit\
+of this is a bias of the method, because the true light curve falls off
+more slowly from its peak than a parabola does; the rest appears in the
+\kmt\ peak data as well, so the peak itself is slightly flatter than the
+best point-lens fit to the whole light curve.
+In addition, a parabola has only three coefficients while the point-lens
+model has four unknowns, so it cannot determine $\fbl$ by itself
+\citep{Paczynski1986}.
+
+Fixing $\tE$ to a wrong value gives precise but biased $\tO$ and $\uo$:
+the formal errors are small, but the values are shifted, and our
+simulations reproduce these shifts. When $\tE$ is scanned on the full
+light curve instead, $\chisq$ is lowest at $\tE = 20.54$\dayunit, the
+value found by OGLE. Without rescaling, the $\dchisq = 1$ interval covers
+the true value in only about 40\% of simulated cases, so the errors must be
+rescaled by $\sqrt{\chisqred}$ \citep{Avni1976}.
+
+With all four parameters free, E1 agrees with OGLE within $1.3\sigma$.
+For E2 the result depends on the baseline: with a baseline fitted to the
+2019 season we find $\tE \approx 16$\dayunit\ and $\fbl \approx 0.9$, an
+almost unblended source, whereas OGLE finds $\tE = 26.7$\dayunit\ and
+$\fbl = 0.325$. The independent \kmt\ light curves, from other telescopes
+and with other photometry, give $\tE = 15.9$\dayunit\ and confirm this
+result. A 2\% uncertainty in the baseline can thus change $\tE$ by a factor
+of 1.7, so automatic survey fits of blended events should be checked
+independently \citep{Skowron2016}.
+
+Both lenses are most likely M dwarfs of about $0.3\,\Msun$ at
+6--8\,kpc, in the bulge or the inner disk \citep{Gould2000, Kroupa2001}.
+We detect no annual parallax in either event, and the injection test
+shows why. The parallax signal comes from the acceleration of the Earth
+projected on the sky, which is largest near the equinoxes and close to
+zero when the bulge is at opposition \citep{Gould2004}. E2 peaked two
+weeks after opposition and is short, so even a large parallax would leave
+no measurable signal; its $\dchisq/\chisqred = 2.2$ is what the test
+predicts for an event that carries no parallax information. E1 peaked
+about 50 days before opposition and lasts longer: an East--West parallax
+of $|\boldsymbol{\pi}_{\rm E}| \ge 0.2$ would have been detected, and the
+best fit reaches $\dchisq/\chisqred = 8.2$, just below the threshold of 9
+that we fixed before fitting the data. A non-detection is still a
+measurement: the E1 bound $\pi_{{\rm E},E} \in [-0.10, 0.30]$ rules out
+nearby low-mass disk lenses and lowers the median mass from 0.35 to
+$0.27\,\Msun$ (Fig.~\ref{fig:massD}b). For E2, the baseline choice changes
+the lens mass by a factor of 1.5 ($0.43$ against $0.29\,\Msun$), more
+than the parallax bound changes it for E1.
+
+Our analysis has three main limitations: the Galactic model is
+simplified; OGLE's errors are formal, so $\Nsig$ is set mainly by our own
+errors; and the cause of the baseline drift of E2 remains unknown. The
+project also showed the value of validating rather than reproducing. With
+the all-season baseline we reproduced OGLE's fit of E2 within $0.6\sigma$;
+only the fit that used no OGLE parameter as input revealed that the time scale
+depends on the baseline. We therefore recommend checking the baseline
+season by season for every blended event.
