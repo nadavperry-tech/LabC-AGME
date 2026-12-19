@@ -96,8 +96,15 @@ def run(key, mode):
         prof[k] = G.interval(xk, pk, red)
         prof_raw[k] = G.interval(xk, pk, 1.0)
     dtp = time.perf_counter() - t2
-    # 4D aligned grid for the marginalised posterior / corner plot (rescaled errors)
-    nsig, n = 4.5, 25
+    # 4D aligned grid for the marginalised posterior / corner plot (rescaled errors).
+    # The Hessian at the minimum underestimates the valley length (the chi^2 is
+    # flatter than a parabola near the floor; for E1 by a factor ~2.2 in sigma),
+    # so a box sized from it alone cuts the tails and narrows the marginal.
+    # Widen the box until it covers nsig profile sigmas on every axis.
+    nsig, n = 4.5, 35
+    ratio = [0.5 * (prof[k][2] - prof[k][1]) / np.sqrt(C[i, i] * max(red, 1.0)) for i, k in enumerate(NAMES)]
+    box_scale = max(1.0, max(ratio)) ** 2
+    C = C * box_scale
     t2 = time.perf_counter()
     S, chi2 = G.aligned_grid(fc.t, fc.F, fc.sF, x0, C * max(red, 1.0), fc.F_base, fit, nsig=nsig, n=n)
     dtd = time.perf_counter() - t2
@@ -143,7 +150,7 @@ def run(key, mode):
                chi2_min=r["chi2_min"], chi2_red=red, dof=len(fc.t) - 4,
                result=res, nsigma_ogle=nsg, ogle=fc.ogle, partA=fc.partA,
                corr_marginal=corr.tolist(), derived=derived, profiled3D=prof3,
-               aligned_grid=dict(n=n, nsig=nsig, runtime_s=dtd, cells=int(chi2.size), profile_runtime_s=dtp,
+               aligned_grid=dict(n=n, nsig=nsig, box_scale=box_scale, runtime_s=dtd, cells=int(chi2.size), profile_runtime_s=dtp,
                                  hessian_cov=C.tolist()),
                lsq=L, sensitivity=sens)
     np.savez_compressed(f"results/partC/partC_{tag}_grid.npz", points=S, chi2=chi2, chi2_red=red, T_ref=fc.T_ref,
